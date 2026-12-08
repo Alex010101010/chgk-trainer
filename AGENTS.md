@@ -52,4 +52,4 @@ T-39: избранное — события `favorite` в существующе
 
 - Общие правила работы для любой модели — `~/ai-rules/RULES.md`; карта всех папок — `~/ai-rules/START.md`. Этот файл — правила проекта; `CLAUDE.md` рядом — только ссылка на него, править нужно `AGENTS.md`.
 - Бэклог — `BACKLOG.md` (закрытые — `BACKLOG_CLOSED.md`); история и решения — `docs/JOURNAL.md`.
-- Память проекта (Flutter-грабли, источники вопросов, договорённости) — `~/.claude/projects/-Users-aleksejnehlebaev-chgk-trainer/memory/`, оглавление `MEMORY.md`. Общие подводные камни — `~/.claude/projects/-Users-aleksejnehlebaev-cloude/memory/pitfalls_*.md`. Запись в память — по правилам `RULES.md` (другие модели — только после «да» пользователя).
+- Память — общая: `~/.claude/projects/-Users-aleksejnehlebaev-cloude/memory/`, оглавление `MEMORY.md`; подводные камни Flutter — `pitfalls_flutter.md`, сбор вопросов — `pitfalls_scraping.md`. Отдельной памяти у проекта нет (слита 08.12.2026); всё по проекту — в `docs/JOURNAL.md`. Запись в память — по правилам `RULES.md` (другие модели — только после «да» пользователя).
